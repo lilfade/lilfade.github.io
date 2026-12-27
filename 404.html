@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // Pages of a project that moved to the High-Thyme-Ventures organisation:
+  // send /food-labeler/<anything> to the same page at its new address.
+  var p = location.pathname;
+  if (p === "/food-labeler" || p.indexOf("/food-labeler/") === 0) {
+    location.replace("https://high-thyme-ventures.github.io" + p + location.search + location.hash);
+  }
+</script>
+</head>
+<body>
+<p>Page not found. Looking for Food Labeler? It is at <a href="https://high-thyme-ventures.github.io/food-labeler/">high-thyme-ventures.github.io/food-labeler</a>.</p>
+</body>
+</html>
